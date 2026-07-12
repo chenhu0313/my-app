@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
         host: '0.0.0.0', // 监听所有地址
-        port: 8080, // 设置端口号
+        port: 8000, // 设置端口号
         // open: true // 自动打开浏览器
   }
 })

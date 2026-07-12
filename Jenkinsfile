@@ -4,7 +4,7 @@ pipeline {
 
     // 声明使用的工具（需要在全局工具配置里配置好）
     tools {
-        nodejs 'NodeJS-18'   // ← 改成你在"全局工具配置"里填的 Node.js 名称
+        nodejs 'NodeJS'   // ← 改成你在"全局工具配置"里填的 Node.js 名称
     }
 
     // 定义流水线的各个阶段
